@@ -4,6 +4,8 @@ Compact. Sufficient.
 
 ![scorphish](https://user-images.githubusercontent.com/2112697/60178902-def52b80-97f2-11e9-961d-0f7c115ccc49.png)
 
+Requires fish 3.5 or later.
+
 ### Left prompt
 
 Abbreviated path, Ruby version and gemset, Python version and virtualenv, Rust
