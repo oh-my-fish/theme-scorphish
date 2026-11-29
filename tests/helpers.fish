@@ -8,7 +8,9 @@ set -g test_globals PATH fish_function_path CALLS_LOG \
   PYTHON_VERSION LAST_PYTHON_KEY VIRTUAL_ENV NODE_VERSION LAST_NODE_KEY NVM_BIN \
   theme_display_rust theme_display_ruby theme_display_virtualenv theme_display_node \
   theme_display_git theme_display_git_dirty GIT_CONFIG_GLOBAL GIT_CONFIG_NOSYSTEM \
-  GIT_EDITOR GIT_DIR GIT_WORK_TREE
+  GIT_EDITOR GIT_DIR GIT_WORK_TREE \
+  CMD_DURATION theme_command_duration_glyph theme_display_command_duration_in_right_prompt \
+  theme_display_pwd_on_second_line
 
 function start_spec
   set -g test_start_dir $PWD

@@ -65,6 +65,13 @@ set -g theme_display_git_on_first_line yes
 set -g theme_display_command_duration_in_right_prompt yes
 ```
 
+ * To change the glyph before the time the last command took (`…` by
+   default; an empty value removes it):
+
+```fish
+set -g theme_command_duration_glyph ⚡️
+```
+
  * To omit only dirty status of current local Git repository and have
    a faster prompt:
 

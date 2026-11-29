@@ -246,7 +246,10 @@ function fish_prompt
   _prompt_versions $blue $gray $green $orange $red
 
   if test "$theme_display_command_duration_in_right_prompt" != yes
-    printf '%s] … %0.3fs ' $gray (math $CMD_DURATION / 1000)
+    set -l glyph …
+    set -q theme_command_duration_glyph; and set glyph $theme_command_duration_glyph
+    test -n "$glyph"; and set glyph " $glyph"
+    printf '%s]%s %0.3fs ' $gray "$glyph" (math $CMD_DURATION / 1000)
   else
     printf '%s] %s ' $gray (date +%H:%M:%S)
   end
