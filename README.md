@@ -102,6 +102,15 @@ Last command's exit code and current time
 set -g theme_display_right_prompt no
 ```
 
+### Tests
+
+The tests use `fish-spec`, which comes with Oh My Fish. Run them from the
+theme's folder with:
+
+```fish
+fish-spec tests/*_spec.fish
+```
+
 ### Acknowledgments
 
 This theme is based on Zish and Coffeandcode themes, many thanks to their
