@@ -11,6 +11,21 @@ Requires fish 3.5 or later.
 Abbreviated path, Ruby version and gemset, Python version and virtualenv, Rust
 version, NodeJS version, Git information and last command execution time.
 
+#### Git information:
+
+The branch is shown with its folders shortened: `feature/prompt-tests` shows
+as `f/prompt-tests`.
+
+```
+‹f/prompt-tests*!+1-2›       * uncommitted, !+1-2: 1 ahead, 2 behind upstream
+‹:5b179d5›                   detached head
+‹v1.2.0:5b179d5›             detached head on a tag
+‹f/prompt-tests|rebase 2/5›  rebase in progress, step 2 of 5
+```
+
+The operation in progress can be `rebase`, `merge`, `cherry-pick`, `revert`,
+`am` or `bisect`.
+
 #### Configuration:
 
 The following options can be added to `~/.config/fish/conf.d/omf.fish` to change
